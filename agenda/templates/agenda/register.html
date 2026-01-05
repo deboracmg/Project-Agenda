@@ -1,0 +1,9 @@
+{% extends "global/index.html" %}
+
+{% block content %}
+    <div class="form-wrapper">
+        <h1>{{ site_title }}</h1>
+
+        {% include "agenda/partials/user-form.html" %}
+    </div>
+{% endblock content %}
